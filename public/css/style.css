@@ -1,0 +1,101 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.sidebar {
+    background-color: #343a40;
+    min-height: calc(100vh - 56px);
+}
+
+.sidebar .nav-link {
+    color: #fff;
+    border-radius: 0;
+    padding: 12px 20px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #495057;
+    color: #fff;
+}
+
+.sidebar .nav-link.active {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.table {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+}
+
+.btn {
+    border-radius: 5px;
+}
+
+.modal-content {
+    border: none;
+    border-radius: 10px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.badge {
+    font-size: 0.8em;
+}
+
+.status-active {
+    color: #28a745;
+}
+
+.status-inactive {
+    color: #6c757d;
+}
+
+.status-frozen {
+    color: #ffc107;
+}
+
+.status-closed {
+    color: #dc3545;
+}
+
+.text-monetary {
+    font-family: 'Courier New', monospace;
+}
+
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        min-height: auto;
+    }
+    
+    .sidebar .nav-link {
+        padding: 8px 15px;
+        font-size: 0.9em;
+    }
+}
